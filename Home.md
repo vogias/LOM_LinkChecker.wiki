@@ -32,9 +32,9 @@ TimeStamp: Data and time of checking
 Step 2: running the link checker with the following parameters in order:
 
   a- metadata folder (e.g., "C:\lomfiles") <br/>
-  b- username ( the user of MySQL DB that accesses to the linkchecker DB e.g., _root_) 
-  c- password ( the password of MySQL user)
-  d- broken Folder (the folder that broken files take place e.g., "C:\brokenfiles")
+  b- username ( the user of MySQL DB that has access to the linkchecker DB e.g., _root_) <br/> 
+  c- password ( the password of MySQL user) <br/>
+  d- broken Folder (the folder that broken files take place e.g., "C:\brokenfiles")<br/>
 
 This is an example of running the jar file:
 
