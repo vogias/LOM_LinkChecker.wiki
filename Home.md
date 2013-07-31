@@ -22,7 +22,7 @@ Step 1: restore the backup exists in this repository (linkchecker.sql) in MySQL.
  - A database entitled **_linkchecker_**
  - A table entitled **_log_**
 
-This database include a table with four fields: logID, URL, FileName, TimeStamp
+This database includes a table with four fields: logID, URL, FileName, TimeStamp
 
 logID: is identifier of the logs
 URL: the URL of the metadata ( it returns "Error" when the URL doesn't exist)
