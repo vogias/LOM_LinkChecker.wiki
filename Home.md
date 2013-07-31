@@ -11,7 +11,7 @@ If the file contains an invalid IEEE LOM metadata (e.g., does not include _techn
 1- **The program is a JAR file and the java JDK should be installed in your machine.** 
 JAVA_HOME has to be set in your system as well.
 
-2- **MySQL (any version) should be also in your machine** 
+2- **MySQL (any version) should be also existed in your machine** 
 
 
 ***
