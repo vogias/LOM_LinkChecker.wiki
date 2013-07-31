@@ -1,0 +1,1 @@
+Welcome to the LOM_LinkChecker wiki!
