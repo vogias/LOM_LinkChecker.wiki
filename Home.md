@@ -18,7 +18,7 @@ JAVA_HOME has to be set in your system as well.
 
 ## Running the linkchecker
 
-Step 1: restore the backup exists in this repository (linkchecker.sql) in MySQL. After restoring, you should have: 
+Step 1: restore the backup exists [here](https://mega.co.nz/#!LgZWmASD!FLXVWCpj-ofRRyiPF65ZkFPcg4A-l8aG6Utm-2pASsg) (linkchecker.sql) in MySQL. After restoring, you should have: 
  - A database entitled **_linkchecker_**
  - A table entitled **_log_**
 
@@ -29,7 +29,7 @@ URL: the URL of the metadata ( it returns "Error" when the URL doesn't exist)
 FileName: full path the checked file
 TimeStamp: Data and time of checking 
 
-Step 2: running the link checker with the following parameters in order:
+Step 2: The jar file of the linkchecker is available at [here](https://mega.co.nz/#!7ggRAIjB!R_dvawbLNxVG0puNzyTVaQGKgQ8l73tYGmzmB_bVQhw). Run the link checker with the following parameters in order:
 
   a- metadata folder (e.g., "C:\lomfiles") <br/>
   b- username ( the user of MySQL DB that has access to the linkchecker DB e.g., _root_) <br/> 
