@@ -18,7 +18,7 @@ JAVA_HOME has to be set in your system as well.
 
 ## Running the linkchecker
 
-Step 1: restore the backup exist in this repository. After restoring, you should have: 
+Step 1: restore the backup exists in this repository (linkchecker.sql) in MySQL. After restoring, you should have: 
  - A database entitled **_linkchecker_**
  - A table entitled **_log_**
 
