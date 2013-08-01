@@ -29,7 +29,7 @@ URL: the URL of the metadata ( it returns "Error" when the URL doesn't exist)
 FileName: full path the checked file
 TimeStamp: Data and time of checking 
 
-Step 2: The jar file of the linkchecker is available at [here](https://mega.co.nz/#!L8pFmKqQ!f-1ohGJFfGppXJGgVllTty13wKYhIYfrVwuimQKKXvQ). Run the link checker with the following parameters in order:
+Step 2: The jar file of the linkchecker is available at [here](https://mega.co.nz/#!TphyySzR!cAjCNjxiqSFU1agEQVQKhT695hYzVASqHgKbgDCPFqo). Run the link checker with the following parameters in order:
 
   a- metadata folder (e.g., "C:\lomfiles") <br/>
   b- username ( the user of MySQL DB that has access to the linkchecker DB e.g., _root_) <br/> 
@@ -55,6 +55,5 @@ When result is -2: the URL is not a http request (maybe it is a ftp or https req
 When result is -3: the timeout error <br/>
 When result is -4: the connection was refused by the server <br/>
 When result is -5: unrecognized error <br/>
-
 
 
