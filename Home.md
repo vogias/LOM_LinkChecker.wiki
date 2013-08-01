@@ -38,4 +38,23 @@ Step 2: The jar file of the linkchecker is available at [here](https://mega.co.n
 
 This is an example of running the jar file:
 
+For windows:
 > lom_linkchecker C:\lomfiles root password C:\brokenfiles
+
+For Linux:
+> lom_linkchecker /usr/lomfiles root password /usr/lomfiles/brokenfiles
+
+
+***
+Results in the database:
+
+When result is 200: the URL is live <br/>
+When result is 403 or 404: the URL is broken<br/>
+When result is 500: the URL is unreachable due to server error<br/>
+When result is -2: the URL is not a http request (maybe it is ftp or https request)<br/>
+When result is -3: the URL is timeout <br/>
+When result is -4: the connection was refused by the server <br/>
+When result is -5: unexpected error <br/>
+
+
+
