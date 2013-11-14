@@ -56,3 +56,6 @@ When result is -3: the timeout error <br/>
 When result is -4: the connection was refused by the server <br/>
 When result is -5: unrecognized error <br/>
 
+## Log file structure
+
+> DATE---METHOD---KIND---JAVACLASS---REPONAME---RECORDSNUM---DEADLINKS---NOTWELLFORMED 
